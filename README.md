@@ -1,6 +1,6 @@
 # **CRM Learning Roadmap: Beginner to Solution Architect**
 
-A complete topic list for your self-learning and LinkedIn knowledge-sharing series.
+A complete topic list for your self-learning and knowledge-sharing series.
 
 ## **Phase 1: CRM Fundamentals**
 
@@ -118,11 +118,6 @@ A complete topic list for your self-learning and LinkedIn knowledge-sharing seri
 88. Designing a multi-country CRM solution
 89. Designing a CRM data migration strategy
 90. Designing an AI-powered CRM ecosystem
-
-## **Our learning format**
-
-<img width="314" height="299" alt="image" src="https://github.com/user-attachments/assets/1eeed132-52d3-4e38-bebe-becd5a21268b" />
-
 
 For each topic, we will follow the same approach:
 
